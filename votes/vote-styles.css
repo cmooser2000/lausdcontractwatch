@@ -53,7 +53,7 @@
 
 /* Why It Matters dark section */
 .vote-why-section {
-  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-light) 100%);
+  background: #1f3a5f;
   padding: 4rem 1.5rem;
 }
 .vote-why-section p {

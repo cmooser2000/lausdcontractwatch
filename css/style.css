@@ -2,6 +2,7 @@
 :root {
     --navy: #1a2332;
     --navy-light: #243044;
+    --blue-block: #1f3a5f;
     --navy-mid: #2c3e50;
     --blue: #2980b9;
     --blue-light: #3498db;
@@ -362,7 +363,7 @@ svg.lucide {
    part of one intentional panel, not a floated element. The
    bottom of this section transitions cleanly to the light page. */
 .spotlight-section {
-    background: linear-gradient(180deg, #1a2332 0%, #1e2a3d 100%);
+    background: var(--navy);
     padding: 3.75rem 1.5rem 4.5rem;
 }
 .spotlight-section-header {
@@ -1036,7 +1037,7 @@ textarea.search-input { resize: vertical; }
     border-bottom: 1px solid var(--border);
 }
 .sidebar-card-highlight {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    background: var(--navy);
     color: var(--white);
     border-color: transparent;
 }
@@ -1128,7 +1129,7 @@ textarea.search-input { resize: vertical; }
 
 /* Plain English Explainer */
 .card-plain-english {
-    background: linear-gradient(135deg, #fffbf0 0%, #fff 50%);
+    background: #fffbf0;
     border-left: 4px solid var(--orange);
 }
 .card-plain-english h3 { color: var(--orange); border-color: #f0d9b5; }
@@ -1140,7 +1141,7 @@ textarea.search-input { resize: vertical; }
 
 /* Why It Matters Card */
 .card-why-matters {
-    background: linear-gradient(135deg, #fef9f0 0%, #fff 50%);
+    background: #fef9f0;
     border-left: 4px solid var(--gold);
 }
 .why-matters-grid {
@@ -1255,7 +1256,7 @@ textarea.search-input { resize: vertical; }
 }
 .share-header {
     padding: 1.25rem 1.5rem 1rem;
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    background: var(--navy);
 }
 .share-header p {
     color: rgba(255,255,255,0.6);
@@ -1473,7 +1474,7 @@ textarea.search-input { resize: vertical; }
     color: var(--navy);
 }
 .compare-contract-summary {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    background: var(--navy);
     color: var(--white);
     border-radius: var(--radius);
     padding: 2rem;
@@ -1679,7 +1680,7 @@ textarea.search-input { resize: vertical; }
 
 /* News Alert Banner */
 .news-alert {
-    background: linear-gradient(90deg, #c0392b, #e74c3c);
+    background: #c0392b;
     color: #fff;
     padding: 0.75rem 1.5rem;
     font-size: 0.9rem;
@@ -2674,7 +2675,7 @@ textarea.search-input { resize: vertical; }
 }
 
 .problems-total-savings {
-    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    background: #2e7d32;
     color: var(--white);
     padding: 2.5rem;
     border-radius: var(--radius);
@@ -2894,7 +2895,7 @@ textarea.search-input { resize: vertical; }
     display: flex;
     gap: 1rem;
     align-items: flex-start;
-    background: linear-gradient(135deg, #fff5f5 0%, #fff8e1 100%);
+    background: #fff5f5;
     border: 1px solid #e8a838;
     border-left: 4px solid var(--red);
     border-radius: var(--radius);
@@ -3218,7 +3219,7 @@ textarea.search-input { resize: vertical; }
 
 /* Chart Section */
 .chart-section {
-    background: linear-gradient(180deg, var(--navy-light) 0%, var(--navy) 100%);
+    background: var(--blue-block);
     padding: 3.5rem 1.5rem 3rem;
 }
 .chart-section-title {
@@ -3341,7 +3342,7 @@ textarea.search-input { resize: vertical; }
 
 /* Pillar Hero */
 .pillar-hero {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 50%, #1a3a5c 100%);
+    background: var(--navy);
     color: var(--white);
     padding: 5rem 1.5rem 4rem;
     text-align: center;
@@ -3412,7 +3413,7 @@ textarea.search-input { resize: vertical; }
 
 /* The Story */
 .pillar-story {
-    background: linear-gradient(180deg, var(--navy) 0%, var(--navy-light) 100%);
+    background: var(--blue-block);
     color: var(--white);
     padding: 4rem 1.5rem;
 }
@@ -3501,7 +3502,7 @@ textarea.search-input { resize: vertical; }
 
 /* What You Can Do */
 .pillar-actions {
-    background: linear-gradient(180deg, var(--navy-light) 0%, var(--navy) 100%);
+    background: var(--navy);
     padding: 3.5rem 1.5rem;
 }
 .pillar-actions-inner {
