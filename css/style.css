@@ -216,7 +216,7 @@ svg.lucide {
 
 /* Hero */
 .hero {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 50%, #1a3a5c 100%);
+    background: var(--navy);
     color: var(--white);
     padding: 4rem 1.5rem;
     text-align: center;
@@ -3138,7 +3138,7 @@ textarea.search-input { resize: vertical; }
 
 /* Five Stats Section */
 .stats-section {
-    background: linear-gradient(180deg, var(--navy) 0%, var(--navy-light) 100%);
+    background: var(--navy);
     padding: 3rem 1.5rem 3.5rem;
 }
 .stats-grid {
