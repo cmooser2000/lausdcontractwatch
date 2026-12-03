@@ -373,7 +373,7 @@ function injectFooter() {
         <h4>About</h4>
         <ul>
           <li><a href="/about.html">Our Mission</a></li>
-          <li><a href="https://lausd.clodhost.com/documents/" target="_blank" rel="noopener">Data Sources</a></li>
+          <li><a href="/sources.html">Data Sources</a></li>
           <li><a href="mailto:lausdcontractwatch@gmail.com">Contact</a></li>
         </ul>
       </div>

@@ -2477,7 +2477,7 @@
       "flag_count": 0,
       "created_at": "2026-03-15 17:07:59",
       "updated_at": "2026-03-16 18:59:07",
-      "ai_analysis": "A $25.5M single-source authorization (January 1, 2026 to December 31, 2030) to renew SAP Enterprise Resource Planning software licenses. Per the board report, SAP supports the District's human resources, payroll, time reporting, finance, budget, accounting and procurement operations. The District moved to SAP's ERP in 2005, has heavily customized it, and says switching would require multi-year planning and a significant budget increase. LAUSD's Procurement Services pages show procurement has migrated to SAP Ariba.",
+      "ai_analysis": "A $25.5M single-source authorization (January 1, 2026 to December 31, 2030) to renew SAP Enterprise Resource Planning software licenses. Per the board report, SAP supports the District's human resources, payroll, time reporting, finance, budget, accounting and procurement operations. The District moved to SAP's ERP in 2005, has heavily customized it, and says switching would require multi-year planning and a significant budget increase. LAUSD's Procurement Services pages say the District is transitioning its vendors to SAP Ariba.",
       "questions_to_ask": "- When did the District last evaluate alternative ERP systems or price the cost of a transition?\n- What is the total annual cost of LAUSD's SAP environment, including licenses, implementation partners and customization support?\n- How have SAP license costs changed compared with the prior license term?",
       "red_flags": "- Single-source renewal. The board report says the District \"has heavily customized SAP's proprietary ERP software, requiring directly procuring through SAP,\" and that switching to another ERP \"would require multi-year planning and a significant budget increase.\"",
       "sources": null,
@@ -2491,8 +2491,8 @@
       "overlap_groups": [],
       "source_links": [
         {
-          "label": "LAUSD Procurement Services, SAP Ariba Phase I",
-          "url": "https://procurement.lausd.org/apps/pages/SAP-ARIBA-PhaseI"
+          "label": "LAUSD Procurement Services, Vendor Services (SAP Ariba transition)",
+          "url": "https://procurement.lausd.org/apps/pages/Vendor-Services"
         }
       ],
       "text_audited": "2026-11-24"
@@ -5547,7 +5547,7 @@
       "department": "Division of Instruction",
       "funding_source": "Title I (42%), Title IV (17%), ELOP (14%), Various per requesting school or office (27%) (per the Oct. 2026 capacity increase)",
       "status": "Active",
-      "notes": "Updated from LAUSD's Sept 29, 2026 report. Previous notes: Per PESP report (UTLA data): $3,553,075 total spent within commitment dates / $3,533,626 in total active commitments as of July 2025, with 190 days left in the active contract as of July 2025. LAUSD's report shows the bench term runs through 6/9/2027. Newsela is venture-backed. Its $100 million Series D in February 2021 was led by Franklin Templeton and co-led by TCV, with Owl Ventures and others participating.",
+      "notes": "Updated from LAUSD's Sept 29, 2026 report. Previous notes: Per PESP report (UTLA data): $3,553,075 total spent within commitment dates / $3,533,626 in total active commitments as of July 2025, with 190 days left in the active contract as of July 2025. LAUSD's report shows the bench term runs through 6/9/2027. Newsela is venture-backed. Its $100 million Series D in February 2021 was led by Franklin Templeton; earlier backers include TCV, Kleiner Perkins, Reach Capital and Owl Ventures (TechCrunch).",
       "source_url": "/documents/LAUSD_Classroom_Technology_Contracts_Report_2026-09-29.pdf#page=6",
       "verification_status": "verified",
       "keywords": "edtech, reading, literacy, news",
@@ -5590,8 +5590,8 @@
           "url": "https://pestakeholder.org/wp-content/uploads/2026/04/PESP_Report_LAUSD_Privatization_April_2026.pdf"
         },
         {
-          "label": "Newsela: Newsela Announces $100 Million Series D Financing (Feb 25, 2021)",
-          "url": "https://newsela.com/about/press-releases/newsela-announces-100-million-series-d-financing"
+          "label": "TechCrunch: Newsela raises $100M and becomes a unicorn (Feb 25, 2021)",
+          "url": "https://techcrunch.com/2021/02/25/newsela-the-replacement-for-textbooks-raises-100m-and-becomes-a-unicorn/"
         }
       ],
       "funding_categories": [
@@ -13708,13 +13708,9 @@
         {
           "label": "OpenGovWA - Lexia Voyager Sopris Inc. corporate registration (Washington)",
           "url": "https://opengovwa.com/corporation/602117399"
-        },
-        {
-          "label": "Lanai Road Elementary (LAUSD) - Lexia Core5 Reading page",
-          "url": "https://lanairoades.lausd.org/apps/pages/index.jsp?uREC_ID=4318840&type=d&pREC_ID=2530948"
         }
       ],
-      "research_notes": "The 1984 founding year and Concord, MA headquarters come from Lexia's press release boilerplate. The Lanai Road Elementary page was seen only as a search result, not opened. Which Lexia products LAUSD schools buy with the $1.77M is not confirmed (Core5 and PowerUp are Lexia's main student products). No lawsuits, data breaches or enforcement actions found.",
+      "research_notes": "The 1984 founding year and Concord, MA headquarters come from Lexia's press release boilerplate. Which Lexia products LAUSD schools buy with the $1.77M is not confirmed (Core5 and PowerUp are Lexia's main student products). No lawsuits, data breaches or enforcement actions found.",
       "researched_at": "October 2026",
       "updated_at": "2026-10-04 00:00:00",
       "id": 62,
